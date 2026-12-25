@@ -1,0 +1,326 @@
+body {
+    margin: 0;
+    background-color: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    border-bottom: 1px solid #252525;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #e63946;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #e63946;
+}
+
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.4),
+        rgba(0, 0, 0, 0.8)
+    ), url("car.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 8%;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 65px);
+    max-width: 700px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #dddddd;
+}
+
+.przycisk {
+    background-color: #e63946;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.przycisk:hover {
+    background-color: #b91c1c;
+    transform: translateY(-4px);
+}
+.uslugi {
+    padding: 80px 8%;
+}
+
+.uslugi h2 {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.oferta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.karta {
+    background: #141414;
+    border: 1px solid #252525;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.karta img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.karta h3,
+.karta p,
+.karta strong {
+    margin: 20px;
+}
+
+.karta p {
+    color: #b0b0b0;
+}
+
+.karta strong {
+    display: block;
+    color: #e63946;
+    font-size: 22px;
+}
+
+.karta:hover {
+    transform: translateY(-8px);
+    border-color: #e63946;
+}
+
+html {
+    scroll-behavior: auto;
+}
+.galeria {
+    padding: 80px 8%;
+}
+
+.galeria h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.zdjecia {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.zdjecia img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.zdjecia img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+}
+.zdjecia img {
+    cursor: zoom-in;
+}
+
+#lightbox {
+    background: transparent;
+    border: none;
+    padding: 0;
+    max-width: 90vw;
+    max-height: 90vh;
+}
+
+#lightbox::backdrop {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+#duze-zdjecie {
+    display: block;
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+#zamknij {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 25px;
+    cursor: pointer;
+}
+.kontakt {
+    padding: 80px 8%;
+    text-align: center;
+    background: #101010;
+}
+
+.kontakt h2 {
+    font-size: 40px;
+}
+
+#formularz {
+    max-width: 550px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#formularz input,
+#formularz select,
+#formularz textarea {
+    padding: 15px;
+    background: #1c1c1c;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+#formularz textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#formularz button {
+    padding: 16px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#status {
+    color: #22c55e;
+}
+.onas {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.onas h2 {
+    font-size: 40px;
+}
+
+.onas p {
+    max-width: 700px;
+    margin: auto;
+    color: #b0b0b0;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+footer {
+    background: #050505;
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid #252525;
+}
+
+footer p {
+    color: #999;
+    font-size: 14px;
+}
+
+footer a {
+    color: #e63946;
+    text-decoration: none;
+}
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        align-items: center;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .oferta,
+    .zdjecia {
+        grid-template-columns: 1fr;
+    }
+
+    .uslugi,
+    .galeria,
+    .onas,
+    .kontakt {
+        padding: 45px 20px;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+}

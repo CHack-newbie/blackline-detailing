@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLACKLINE Detailing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">BLACK<span>LINE</span></div>
+
+        <div class="menu">
+            <a href="#start">Start</a>
+            <a href="#uslugi">Usługi</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#kontakt">Kontakt</a>
+        </div>
+    </nav>
+    <section class="hero" id="start">
+    <h1>Perfekcja w każdym detalu.</h1>
+    <p>Profesjonalna pielęgnacja Twojego samochodu.</p>
+    <a class="przycisk" href="#uslugi">Zobacz ofertę</a>
+</section>
+<section class="uslugi" id="uslugi">
+    <h2>Nasze usługi</h2>
+
+    <div class="oferta">
+
+        <div class="karta">
+            <img src="polerowanie.jpg" alt="Polerowanie lakieru">
+            <h3>Korekta lakieru</h3>
+            <p>Usuwanie drobnych rys i przywracanie połysku.</p>
+            <strong>Od 499 zł</strong>
+        </div>
+
+        <div class="karta">
+            <img src="ceramika.jpg" alt="Powłoka ceramiczna">
+            <h3>Powłoka ceramiczna</h3>
+            <p>Długotrwała ochrona lakieru samochodu.</p>
+            <strong>Od 999 zł</strong>
+        </div>
+
+        <div class="karta">
+            <img src="wnetrze.jpg" alt="Czyszczenie wnętrza">
+            <h3>Detailing wnętrza</h3>
+            <p>Kompleksowe czyszczenie wnętrza pojazdu.</p>
+            <strong>Od 249 zł</strong>
+        </div>
+
+    </div>
+<section class="onas" id="onas">
+    <h2>O nas</h2>
+    <p>
+        BLACKLINE to studio detailingu samochodowego
+        stawiające na precyzję, jakość i indywidualne
+        podejście do każdego pojazdu.
+    </p>
+</section>
+</section>
+    <section class="kontakt" id="kontakt">
+    <h2>Umów wizytę</h2>
+
+    <form id="formularz">
+        <input type="text" name="imie"
+               placeholder="Twoje imię" required>
+
+        <input type="email" name="email"
+               placeholder="Adres e-mail" required>
+        
+        <input type="tel" name="Nr.tel"
+               placeholder="Numer Tel." required>
+
+        <select name="usluga" required>
+            <option value="">Wybierz usługę</option>
+            <option>Korekta lakieru</option>
+            <option>Powłoka ceramiczna</option>
+            <option>Detailing wnętrza</option>
+        </select>
+
+        <textarea name="wiadomosc"
+                  placeholder="Twoja wiadomość" required></textarea>
+
+        <button type="submit">Wyślij zapytanie</button>
+
+        <p id="status" role="status"></p>
+    </form>
+</section>
+    <dialog id="lightbox">
+    <button id="zamknij" aria-label="Zamknij">×</button>
+    <img id="duze-zdjecie" alt="">
+</dialog>
+    <section class="galeria" id="galeria">
+    <h2>Galeria</h2>
+
+    <div class="zdjecia">
+        <img src="auto1.jpg" alt="Samochód po detailingu">
+        <img src="auto2.jpg" alt="Zadbane wnętrze">
+        <img src="auto3.jpg" alt="Wypolerowany samochód">
+    </div>
+    <footer>
+    <div class="logo">BLACK<span>LINE</span></div>
+
+    <p>Profesjonalny detailing samochodowy</p>
+
+    <p>© 2026 BLACKLINE Detailing</p>
+    <p>Projekt demonstracyjny</p>
+
+    <a href="#start">Wróć na górę ↑</a>
+</footer>
+    <script src="script.js"></script>
+</section>
+</body>
+</html>
